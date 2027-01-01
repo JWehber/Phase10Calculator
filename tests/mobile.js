@@ -1,4 +1,4 @@
-;async (page) => {
+async (page) => {
   const click = (name) =>
     page.getByRole('button', { name, exact: true }).click({ timeout: 3000 })
   const check = async (text) =>
